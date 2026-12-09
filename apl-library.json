@@ -1,20 +1,20 @@
 {
-  "name": "specfuse_orchestrator",
-  "package": "specfuse-orchestrator",
-  "version": "1.0.0",
-  "title": "مكتبة specfuse_orchestrator — مكتبة specfuse للغة APL للغة APL",
-  "description": "مكتبة specfuse للغة APL. كلمات عربية للغة APL تلف حزمة specfuse.",
-  "entry": "specfuse_orchestrator_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "specfuse-orchestrator"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "specfuse_orchestrator"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-specfuse_orchestrator"
+ "name": "specfuse_orchestrator",
+ "package": "specfuse-orchestrator",
+ "version": "1.0.0",
+ "title": "مكتبة specfuse_orchestrator للغة APL",
+ "description": "مكتبة specfuse للغة APL. كلمات عربية للغة APL تلف حزمة specfuse.",
+ "entry": "specfuse_orchestrator_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "specfuse-orchestrator"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "specfuse_orchestrator"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-specfuse_orchestrator"
 }
