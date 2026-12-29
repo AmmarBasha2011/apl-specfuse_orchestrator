@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة specfuse_orchestrator للغة APL
 
 مكتبة specfuse للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `specfuse`.
